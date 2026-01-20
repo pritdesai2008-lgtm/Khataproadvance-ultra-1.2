@@ -1,0 +1,17 @@
+{
+  "name": "KhataGenius v1.0",
+  "short_name": "KhataGenius",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0B1020",
+  "theme_color": "#6366F1",
+  "description": "KhataGenius \u2014 fast khata entry with WhatsApp sharing, PDF reports, and summary filters.",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
